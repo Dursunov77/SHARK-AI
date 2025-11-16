@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHARK AI - Будущее Искусственного Интеллекта</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bs-dark-deep: #0a0a0a;
+            --bs-primary-shark: #60148b; 
+            --bs-secondary-dark: #1e2229;
+            --bs-text-light: #f8f9fa;
+        }
+        body {
+            background-color: var(--bs-dark-deep);
+            color: var(--bs-text-light);
+            font-family: 'Roboto', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .section-padding {
+            padding: 100px 0;
+        }
+  
+        .hero-section {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--bs-text-light);
+            border-bottom: 5px solid var(--bs-primary-shark);
+        }
+        .hero-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+            filter: brightness(0.4) grayscale(0.2);
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(30, 34, 41, 0.8) 0%, rgba(16, 16, 16, 0.8) 100%);
+            z-index: 0;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            padding: 20px;
+        }
+
+
+        .navbar-dark {
+            background-color: var(--bs-dark-deep) !important;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .navbar-brand, .nav-link:hover {
+            color: var(--bs-primary-shark) !important;
+        }
+
+        .card-modern {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background-color: var(--bs-secondary-dark);
+            border: 1px solid rgba(96, 20, 139, 0.2);
+        }
+        .card-modern:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(96, 20, 139, 0.4);
+        }
+   
+        .display-shark {
+            font-weight: 900;
+            color: var(--bs-primary-shark);
+            text-shadow: 0 0 10px rgba(96, 20, 139, 0.4);
+        }
+      
+        .btn-shark {
+            background-color: var(--bs-primary-shark);
+            border-color: var(--bs-primary-shark);
+            color: var(--bs-dark-deep);
+            font-weight: 700;
+            transition: background-color 0.3s ease;
+        }
+        .btn-shark:hover {
+            background-color: #7b1fa2;
+            border-color: #7b1fa2;
+            color: var(--bs-text-light);
+        }
+        
+        .team-member-img {
+         
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border: 3px solid var(--bs-primary-shark);
+            margin-bottom: 15px;
+        }
+        .product-img {
+            
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+            border-bottom: 2px solid var(--bs-primary-shark);
+        }
+       
+        .carousel-control-prev-icon, .carousel-control-next-icon {
+            filter: invert(1);
+        }
+        .carousel-indicators [data-bs-target] {
+            background-color: var(--bs-primary-shark);
+        }
+        /
+        #about .lead {
+            color: var(--bs-text-light); 
+        }
+        
+    </style>
+</head>
+<body class="bg-dark">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-lg">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#home">SHARK AI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">О компании</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#team">Команда</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Продукты</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <video autoplay muted loop class="hero-video" poster="http://placehold.it/1920x1080?text=Запасное+изображение">
+            <source src="source/background.mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео HTML5.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <h1 class="display-1 fw-black mb-4 display-shark">
+                        Будущее ИИ. Сегодня.
+                    </h1>
+                    <p class="lead text-white-50 mb-5">
+                        SHARK AI создает прорывные алгоритмы, которые трансформируют индустрии от финансов до здравоохранения.
+                    </p>
+                    <a href="#products" class="btn btn-shark btn-lg px-5 py-3 shadow-lg">Начать Исследование <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+  <section class="section-padding pt-0">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold text-light">Последние Инновации</h2>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card card-modern h-100 p-3">
+                    <div class="card-body">
+                        <i class="bi bi-robot fs-3 me-2 text-warning"></i>
+                        <h5 class="card-title fw-bold text-warning mt-2">Релиз SHARK Engine 3.0</h5>
+                        <p class="card-text text-light">Новое поколение нашей вычислительной платформы с поддержкой квантового обучения. Увеличение скорости в 5 раз.</p>
+                        <span class="badge bg-primary-subtle text-primary-emphasis">24 Октября 2025</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card card-modern h-100 p-3">
+                    <div class="card-body">
+                        <i class="bi bi-shield-lock-fill fs-3 me-2 text-warning"></i>
+                        <h5 class="card-title fw-bold text-warning mt-2">Сотрудничество с BioTech</h5>
+                        <p class="card-text text-light">Партнерство с "Alpha Genetics" для разработки персонализированных лекарств на базе ИИ-анализа геномов.</p>
+                        <span class="badge bg-primary-subtle text-primary-emphasis">10 Ноября 2025</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="about" class="section-padding bg-secondary-dark">
+    <div class="container">
+        <h2 class="text-center mb-5 display-shark">О Нас</h2>
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <p class="lead">
+                    SHARK AI была основана в 2018 году командой visioner-инженеров с целью демократизировать доступ к передовым технологиям ИИ. Мы верим, что истинный прогресс лежит на пересечении глубоких исследований и этичного применения.
+                </p>
+                <p class="text-white-50">
+                    Наши ключевые направления: компьютерное зрение, обработка естественного языка и ИИ для принятия решений. Мы гордимся тем, что наши решения работают круглосуточно, помогая нашим клиентам достигать невозможного.
+                </p>
+                <a href="#contacts" class="btn btn-outline-info mt-3">Стать Партнером</a>
+            </div>
+            <div class="col-lg-6 text-center">
+                <i class="bi bi-bezier2 display-1 text-info opacity-75"></i>
+                <p class="mt-3 fs-5 fw-bold text-info">Инновации. Этика. Масштаб.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="team" class="section-padding">
+    <div class="container">
+        <h2 class="text-center mb-5 display-shark">Ключевая Команда</h2>
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="card card-modern text-center h-100 p-3">
+                    <div class="card-body">
+                        <img src="source/Alexey.jpg" class="rounded-circle team-member-img" alt="Фото Алексея Новикова">
+                        <h5 class="card-title fw-bold text-light">Алексей Новиков</h5>
+                        <p class="text-light mb-1">CEO & Основатель</p>
+                        <p class="small text-light">Создал архитектуру ядра "Deep Wave". 15+ лет в Big Data.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="card card-modern text-center h-100 p-3">
+                    <div class="card-body">
+                        <img src="source/elena.jpg" class="rounded-circle team-member-img" alt="Фото Елены Смирновой">
+                        <h5 class="card-title fw-bold text-light">Елена Смирнова</h5>
+                        <p class="text-light mb-1">CTO & Главный Разработчик</p>
+                        <p class="small text-light">Лидер в области NLP, оптимизировала модель "Tide" на 400%.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="card card-modern text-center h-100 p-3">
+                    <div class="card-body">
+                        <img src="source/igor.jpg" class="rounded-circle team-member-img" alt="Фото Игоря Петрова">
+                        <h5 class="card-title fw-bold text-light">Игорь Петров</h5>
+                        <p class="text-light mb-1">Финансовый Директор</p>
+                        <p class="small text-light">Привлек $50 млн инвестиций. Отвечает за стратегический рост.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="card card-modern text-center h-100 p-3">
+                    <div class="card-body">
+                        <img src="source/marina.jpg" class="rounded-circle team-member-img" alt="Фото Марины Волковой">
+                        <h5 class="card-title fw-bold text-light">Марина Волкова</h5>
+                        <p class="text-light mb-1">Руководитель по Этике ИИ</p>
+                        <p class="small text-light">Разработала "Кодекс Честности" для всех алгоритмов SHARK AI.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="products" class="section-padding bg-secondary-dark">
+    <div class="container">
+        <h2 class="text-center mb-5 display-shark">Наши Продукты</h2>
+
+        <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            </div>
+            <div class="carousel-inner pb-5">
+
+                <div class="carousel-item active">
+                    <div class="row g-4 justify-content-center">
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card card-modern h-100">
+                                <img src="source/FinAi.jpg" class="card-img-top product-img" alt="Изображение продукта FinAI Predictor">
+                                <div class="card-body p-4 text-center">
+                                    <i class="bi bi-graph-up-arrow fs-2 text-primary-shark mb-3"></i>
+                                    <h4 class="card-title text-warning fw-bold">FinAI Predictor</h4> 
+                                    </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card card-modern h-100">
+                                <img src="source/Vision Guard.jpg" class="card-img-top product-img" alt="Изображение продукта Vision Guard">
+                                <div class="card-body p-4 text-center">
+                                    <i class="bi bi-camera-video-fill fs-2 text-primary-shark mb-3"></i>
+                                    <h4 class="card-title text-warning fw-bold">Vision Guard</h4> 
+                                    </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card card-modern h-100">
+                                <img src="source/TextSynth Pro.jpg" class="card-img-top product-img" alt="Изображение продукта TextSynth Pro">
+                                <div class="card-body p-4 text-center">
+                                    <i class="bi bi-pencil-square fs-2 text-primary-shark mb-3"></i>
+                                    <h4 class="card-title text-warning fw-bold">TextSynth Pro</h4> 
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card card-modern h-100">
+                                <img src="source/MediScan DX.jpg" class="card-img-top product-img" alt="Изображение продукта MediScan DX">
+                                <div class="card-body p-4 text-center">
+                                    <i class="bi bi-heart-pulse-fill fs-2 text-primary-shark mb-3"></i>
+                                    <h4 class="card-title text-warning fw-bold">MediScan DX</h4> 
+                                    </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card card-modern h-100">
+                                <img src="source/Cloud Core.jpg" class="card-img-top product-img" alt="Изображение продукта Cloud Core">
+                                <div class="card-body p-4 text-center">
+                                    <i class="bi bi-cloud-arrow-up-fill fs-2 text-primary-shark mb-3"></i>
+                                    <h4 class="card-title text-warning fw-bold">Cloud Core</h4> 
+                                    </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card card-modern h-100">
+                                <img src="source/NetShield AI.jpg" class="card-img-top product-img" alt="Изображение продукта NetShield AI">
+                                <div class="card-body p-4 text-center">
+                                    <i class="bi bi-incognito fs-2 text-primary-shark mb-3"></i>
+                                    <h4 class="card-title text-warning fw-bold">NetShield AI</h4> 
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Предыдущий</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Следующий</span>
+            </button>
+        </div>
+        </div>
+</section>
+<section id="contacts" class="section-padding">
+    <div class="container">
+        <h2 class="text-center mb-5 display-shark">Свяжитесь с Нами</h2>
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <h4 class="text-warning mb-4 fw-bold">Отправьте Запрос</h4>
+                <form id="contactsForm" class="p-4 card-modern">
+                    <div class="mb-4">
+                        <label for="inputName" class="form-label text-white-50">Ваше Имя</label>
+                        <input type="text" class="form-control bg-dark border-secondary text-light" id="inputName" placeholder="Иван" >
+                    </div>
+                    <div class="mb-4">
+                        <label for="inputEmail" class="form-label text-white-50">Email</label>
+                        <input type="email" class="form-control bg-dark border-secondary text-light" id="inputEmail" placeholder="example@company.com" >
+                    </div>
+                    <div class="mb-4">
+                        <label for="inputMessage" class="form-label text-white-50">Сообщение</label>
+                        <textarea class="form-control bg-dark border-secondary text-light" id="inputMessage" rows="5" placeholder="Ваш вопрос или предложение..." ></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-shark w-100 fw-bold">Отправить Сообщение</button>
+                </form>
+            </div>
+            
+            <div class="col-lg-6">
+                <h4 class="text-warning mb-4 fw-bold">Наш Главный Офис</h4>
+                <ul class="list-unstyled fs-5">
+                    <li class="mb-3"><i class="bi bi-geo-alt-fill text-info me-3"></i> Адрес: 050000, г. Алматы, Проспект Достык, 123</li>
+                    <li class="mb-3"><i class="bi bi-telephone-fill text-info me-3"></i> Телефон: +7 (777) 777-77-77</li>
+                    <li class="mb-3"><i class="bi bi-envelope-fill text-info me-3"></i> Email: contact@sharkai.kz</li>
+                </ul>
+                
+                <h5 class="mt-4 text-warning fw-bold">Местоположение</h5>
+                <div class="ratio ratio-16x9 rounded-3 shadow-lg card-modern border-0">
+                    <iframe 
+                        src="https://maps.google.com/maps/contrib/113701399275822857569" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade" 
+                        class="rounded-3 bg-secondary-dark"
+                        title="Карта Алматы, Казахстан">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="bg-secondary-dark text-center py-4 mt-5">
+    <div class="container">
+        <p class="mb-0 small text-white-50">© 2025 SHARK AI. Интеллект, опережающий завтра. | Сделано с <span class="text-danger">♥</span> и Bootstrap 5.</p>
+        <div class="mt-3 fs-5">
+            <a href="#" class="text-info mx-2"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="text-info mx-2"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-info mx-2"><i class="bi bi-github"></i></a>
+        </div>
+    </div>
+</footer>
+
+<div class="modal fade" id="thankYouModal" tabindex="-1" aria-labelledby="thankYouModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-secondary-dark text-light border-0 card-modern">
+            <div class="modal-header border-bottom-0">
+                <h5 class="modal-title display-shark" id="thankYouModalLabel"><i class="bi bi-check-circle-fill me-2"></i> Запрос Отправлен!</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p class="lead">Спасибо за обращение к SHARK AI!</p>
+                <p class="text-white-50">Мы ценим ваш интерес. Наш менеджер свяжется с вами по указанному Email в течение 24 часов.</p>
+            </div>
+            <div class="modal-footer border-top-0">
+                <button type="button" class="btn btn-shark" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+<script>
+    document.getElementById('contactsForm').addEventListener('submit', function(event) {
+        // Предотвращаем стандартную отправку формы
+        event.preventDefault();
+
+        // Создаем экземпляр модального окна
+        var thankYouModal = new bootstrap.Modal(document.getElementById('thankYouModal'));
+
+        // Показываем модальное окно
+        thankYouModal.show();
+
+        // Очищаем поля формы (опционально)
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
